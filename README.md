@@ -1,160 +1,140 @@
-<div align="center">
+# Vijayakumar S
 
-<img src="./assets/banner.svg" alt="Vijayakumar S, AI/ML Engineer. Language models, speech, retrieval and agents, built to run in production." width="100%"/>
+**AI / ML Engineer** | Chennai, India | 3.5+ years of experience
 
-<p>
-<a href="mailto:vijay.aieng@gmail.com"><img src="https://img.shields.io/badge/Email-vijay.aieng@gmail.com-1D4ED8?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://www.linkedin.com/in/vijay-aieng/"><img src="https://img.shields.io/badge/LinkedIn-vijay--aieng-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://vijayai.site"><img src="https://img.shields.io/badge/Portfolio-vijayai.site-0E7490?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<a href="https://github.com/VijayAIeng"><img src="https://img.shields.io/badge/GitHub-VijayAIeng-334155?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-</p>
+I build language, speech and retrieval systems and take them from idea to production. My work is mostly in LLM applications, multilingual speech (TTS and ASR), RAG and agents.
 
-</div>
+[Email](mailto:vijay.aieng@gmail.com) | [LinkedIn](https://linkedin.com/in/vijay-aieng) | [Portfolio](https://www.vijayai.site) | [GitHub](https://github.com/VijayAIeng)
 
 ---
 
-<img src="./assets/h-about.svg" alt="About" width="100%"/>
+## What I am focused on
 
-I am an AI Engineer. I build models and LLMs and take them all the way to production. I work mostly on speech and language models, from the architecture and the data to training, fine-tuning and serving.
+- **Speech AI for Indian languages:** TTS, voice cloning, text normalization and diarization for multilingual and code-mixed audio.
+- **LLM and RAG systems that run in production:** low latency, measured quality, controlled cost.
+- **Agents with clear limits:** tools, memory, step limits and recovery when something fails.
 
-On the speech side, I have worked on zero-shot voice cloning and voice conversion. I contributed DIS-vector embeddings for voice conversion and EMOD for emotion extraction, and I worked with Transformer and VAE based architectures. I have fine-tuned VITS, XTTS and Whisper, and I handle the TTS data preparation and training as well.
-
-On the language side, I have built Transformers and Mixture of Experts from scratch, and I work on fine-tuning and prompt engineering to get models ready for real products.
-
-I work at Tapaya Technologies LLP, where I build Brahm Studio, an AI website builder for React sites with a design canvas and tool-using agents. I care most about the parts people skip: clean tool contracts, safe permissions, evaluation numbers, and recovery when something fails.
+I care about the parts people skip: measuring before and after a change, testing failure paths, and keeping systems fast and cheap to run.
 
 ---
 
-<img src="./assets/h-highlights.svg" alt="Highlights" width="100%"/>
+## Work experience
 
-| Metric | Result |
+### AI / ML Engineer, Tapaya Technologies LLP (Jul 2024 to Present, Remote)
+
+**Brahm Studio** (official company product): an AI website builder that generates React websites, similar in idea to Lovable and Onlook.
+
+- Led the AI generation layer: a user describes a site in chat, and the system generates a complete React (Vite, Tailwind CSS) project, builds it and shows a live preview.
+- Built multi-agent LLM pipelines and chat services in FastAPI: agent workflows, tool calling and RAG over project files, so generated code stays consistent across pages.
+- Added conversation memory with Supabase PostgreSQL and Qdrant.
+- Built pre-warmed Docker preview environments, live preview and project state sync. Redesigned canvas-to-code sync into an in-canvas code editor.
+- The implementation is confidential, so I can only share this overview.
+
+**Speech AI and research**
+
+- Developed a complete multilingual TTS system for Indian languages (12 languages) by modifying and fine-tuning Coqui TTS, YourTTS and XTTS-v2. First-token latency is under 200 ms, and user satisfaction increased by 25%.
+- Built a text normalization pipeline for TTS and ASR data (Tanglish, Manglish, Hinglish).
+- Built speaker diarization and language diarization for multilingual audio.
+- Co-developed **Shabdh** (zero-shot voice cloning) and **EMOD** (emotion transfer for TTS). Presented at LIMMITS 2024 and 2025.
+
+**Agents**
+
+- Built multi-agent pipelines in LangGraph and CrewAI with tool calling and long-term memory, cutting manual workflow time by 60%.
+
+### Machine Learning Engineer Intern, Tapaya Technologies LLP (Oct 2023 to Jun 2024)
+
+- Fine-tuned ASR and TTS models on 50+ hours of multilingual data with LoRA and PEFT, reducing Word Error Rate by 18%.
+
+### Data Scientist Intern, Simplilearn (Nov 2022 to Sep 2023)
+
+- Built and evaluated 10+ supervised and deep learning models for classification, regression and NLP.
+
+---
+
+## Personal projects
+
+These are my own projects, built outside my job. Each repository has its own README.
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Real-Time Voice Agent](https://github.com/VijayAIeng/realtime-voice-agent) | Streaming speech-to-speech assistant | Whisper, Llama 3, XTTS-v2, WebSockets, Kubernetes |
+| [Hybrid RAG Platform](https://github.com/VijayAIeng/hybrid-rag-platform) | Retrieval over 1M+ documents | BGE-M3, Weaviate, Neo4j, Qwen3-8B, vLLM, FastAPI |
+| [LLM Serving Gateway](https://github.com/VijayAIeng/llm-serving-gateway) | Multi-tenant inference gateway | FastAPI, vLLM, Redis, Kubernetes, Prometheus, Grafana |
+| [Text-to-SQL Agent](https://github.com/VijayAIeng/text-to-sql-agent) | Self-correcting SQL agent | LangGraph, PostgreSQL, FastAPI |
+| [LLM Fine-Tuning with LoRA and QLoRA](https://github.com/VijayAIeng/llm-lora-finetuning) | Fine-tuning pipeline for an open-source LLM | PyTorch, Hugging Face PEFT, vLLM |
+
+### Details
+
+**Real-Time Voice Agent**
+- Streams every stage (speech recognition, LLM, speech synthesis) instead of waiting for full outputs, which gives response time under 500 ms.
+- GPU profiling, request batching and quantization cut infrastructure cost by 30%.
+
+**Hybrid RAG Platform**
+- Combines vector search with knowledge-graph context over more than 1 million documents.
+- Includes access control and audit logging. Retrieval precision improved by 40%.
+
+**LLM Serving Gateway**
+- Semantic caching, routing between smaller and larger models, per-team rate limits, failover and token streaming.
+- Latency and throughput are tracked on Grafana dashboards.
+
+**Text-to-SQL Agent**
+- Retrieves the relevant schema, writes and validates SQL, repairs its own errors and explains the result.
+- Uses a read-only database user and query limits for safety.
+
+**LLM Fine-Tuning with LoRA and QLoRA**
+- Dataset preparation, LoRA and QLoRA fine-tuning, evaluation against the base model, and serving with vLLM.
+
+---
+
+## Research and open source
+
+| Project | What it is | Links |
+|---|---|---|
+| **Shabdh** | Multilingual zero-shot voice cloning with disentangled speaker embeddings. 97.3% speaker verification accuracy across 12+ languages. Submitted to LIMMITS 2025. | [GitHub](https://github.com/NN-Project-1/dis-Vector-Embedding) / [Demo](https://nn-project-1.github.io/dis-vector_web/) |
+| **EMOD** | Zero-shot emotion transfer for expressive TTS, with controllable prosody and no per-emotion fine-tuning. | [GitHub](https://github.com/NN-Project-2/Emotion-TTS-Embeddings) / [Demo](https://nn-project-2.github.io/Emotion-TTS-web/) |
+
+---
+
+## Currently building
+
+Personal projects in progress, to go deeper into how models work:
+
+- **VIJI-LLM:** my own conversational language model as a modular Python project: data preparation, tokenizer, model layers, training, evaluation, inference and fine-tuning.
+- **Text-to-image model:** a small latent diffusion transformer (DiT) sized for laptops, trained on a MacBook.
+- **Agent framework:** a small Python framework with an Agent, Task and Crew style API that runs on local models.
+
+---
+
+## Tech stack
+
+| Area | Tools |
 |---|---|
-| Voice pipeline latency | Under 500 ms |
-| Infrastructure cost | 30% lower after GPU batching and quantization |
-| Retrieval scale | More than 1 million documents |
-| Research | Presented at LIMMITS 2024 and 2025 |
+| LLMs and agents | Transformers, LoRA, QLoRA, PEFT, vLLM, Ollama, LangChain, LangGraph, CrewAI, MCP |
+| Retrieval | BGE-M3, Weaviate, Qdrant, ChromaDB, FAISS, Neo4j, hybrid search, reranking |
+| Speech | Whisper, wav2vec 2.0, HuBERT, Coqui TTS, YourTTS, XTTS-v2, StyleTTS2, VITS |
+| ML and DL | Python, PyTorch, TensorFlow, Hugging Face, scikit-learn, NumPy, pandas |
+| Backend and MLOps | FastAPI, WebSockets, Docker, Kubernetes, MLflow, CI/CD, Prometheus, Grafana |
+| Data and cloud | PostgreSQL, MongoDB, Redis, SQL, AWS (SageMaker, EC2) |
+| Web | TypeScript, JavaScript, React, Vite, Tailwind CSS, Next.js |
 
 ---
 
-<img src="./assets/h-models.svg" alt="What I Do With Models" width="100%"/>
+## How I work
 
-| Area | What I work on | Tools |
-|---|---|---|
-| ![Language models](https://img.shields.io/badge/Language_models-1D4ED8?style=flat-square) | Fine-tuning with SFT, LoRA, QLoRA, PEFT and DPO. Evaluation. Tool calling and structured output. | PyTorch, Hugging Face Transformers |
-| ![Inference and serving](https://img.shields.io/badge/Inference_and_serving-0E7490?style=flat-square) | KV cache, batching, quantization, speculative decoding. Lower latency and lower cost per request. | vLLM, Ollama, ONNX, TensorRT, DeepSpeed |
-| ![Speech](https://img.shields.io/badge/Speech-4338CA?style=flat-square) | Speech recognition, text to speech, multilingual voice cloning. | Whisper, wav2vec 2.0, XTTS-v2, StyleTTS2, VITS |
-| ![Retrieval](https://img.shields.io/badge/Retrieval-047857?style=flat-square) | Chunking, embeddings, hybrid search, reranking, graph retrieval. | BGE-M3, Weaviate, Qdrant, FAISS, Neo4j |
-| ![Agents](https://img.shields.io/badge/Agents-1D4ED8?style=flat-square) | Tool-using workflows with memory, step limits and review. | LangGraph, LangChain, CrewAI, MCP |
-| ![Model operations](https://img.shields.io/badge/Model_operations-334155?style=flat-square) | Experiment tracking, evaluation, CI/CD, monitoring. | MLflow, Docker, Kubernetes, FastAPI |
-
----
-
-<img src="./assets/h-current.svg" alt="Current Work: Brahm Studio" width="100%"/>
-
-Brahm Studio is an AI website builder for React. A chat assistant, a visual design canvas and tool-using agents work together on the same page. You can describe a page and let the model build it, or edit it by hand on the canvas, and both stay in sync. The implementation is confidential, so I can only share the overview.
-
-**My part**
-
-- End-to-end work across the interface, the agent layer and the backend.
-- Designing how an agent receives context, chooses tools and recovers from errors.
-- Streaming results live so the product feels fast.
-- Safety by design: clear permissions, hard limits and one-click undo for AI changes.
-
----
-
-<img src="./assets/h-experience.svg" alt="Experience" width="100%"/>
-
-<img src="./assets/role-ai.svg" alt="AI / ML Engineer, Tapaya Technologies LLP, Remote, India, Jul 2024 to Present" width="100%"/>
-
-- **Brahm Studio:** React website builder with a design canvas and tool-using agents.
-- **Conversational voice AI:** Streaming pipeline with Whisper, Llama 3 and XTTS-v2 over WebSockets and Kubernetes. Reached sub-500 ms latency and cut infrastructure cost by 30% with GPU batching and quantization.
-- **Enterprise retrieval:** Hybrid search with BGE-M3, Weaviate and Neo4j over more than one million documents.
-- **Agent workflows:** LangGraph and CrewAI workflows with persistent context and multi-step tasks.
-- **Speech research:** Shabdh, a multilingual zero-shot voice cloning project, presented at LIMMITS'24 and LIMMITS'25.
-
-<img src="./assets/role-ml.svg" alt="Machine Learning Engineer Intern, Tapaya Technologies LLP, Oct 2023 to Jun 2024" width="100%"/>
-
-- Fine-tuned speech recognition and synthesis models on multilingual audio with LoRA and PEFT.
-- Used MLflow and CI/CD for evaluation and tracking.
-- Reached an 18% word error rate on one ASR project.
-
-<img src="./assets/role-ds.svg" alt="Data Scientist Intern, Simplilearn, India, Nov 2022 to Sep 2023" width="100%"/>
-
-- Built and evaluated classification, regression and NLP models, and summarized results for decisions.
-
----
-
-<img src="./assets/h-projects.svg" alt="Selected Projects" width="100%"/>
-
-| Project | What it is | Stack |
-|---|---|---|
-| **Shabdh** | Multilingual zero-shot voice cloning | PyTorch, XTTS-v2, ASR, TTS |
-| **EMOD** | Expressive speech synthesis | PyTorch, StyleTTS2 |
-| **Enterprise RAG Platform** | Hybrid retrieval over a large document collection | LangChain, Weaviate, Neo4j |
-| **Streaming Conversational Agent** | Real-time voice agent | FastAPI, LangGraph, WebSockets |
-
----
-
-<img src="./assets/h-building.svg" alt="Currently Building" width="100%"/>
-
-These are personal projects I am working on to go deeper into models. They are in progress.
-
-- **VIJI-LLM:** My own conversational language model, built as a modular Python project: data preparation, tokenizer, model layers, training, evaluation, inference and fine-tuning.
-- **Text-to-image model:** A latent diffusion transformer (DiT) sized for laptops and phones, trained on a MacBook.
-- **Agent framework:** A small Python framework with an Agent, Task and Crew style API, running on local models.
-
----
-
-<img src="./assets/h-how.svg" alt="How I Work" width="100%"/>
-
-- I write the output contract first, then generate code.
-- I test failure paths first: bad input, dropped streams, hostile paths.
+- I write the output contract first, then the code.
+- I test failure paths first: bad input, dropped streams, unsafe paths.
 - I keep secrets out of prompts and code, and ship an example env file.
 - I build the thinnest working slice, then widen it.
-- I always measure before and after a change, so I know the number.
+- I measure before and after every change, so I know the real number.
 
 ---
 
-<img src="./assets/h-skills.svg" alt="Technical Skills" width="100%"/>
+## Education
 
-| Category | Skills |
-|---|---|
-| ![LLMs and GenAI](https://img.shields.io/badge/LLMs_and_GenAI-1D4ED8?style=flat-square) | Transformers, prompt design, structured output, tool calling, LoRA, QLoRA, PEFT, vLLM, Ollama |
-| ![Agents and MCP](https://img.shields.io/badge/Agents_and_MCP-1D4ED8?style=flat-square) | LangGraph, LangChain, LlamaIndex, CrewAI, AutoGen, MCP servers and clients, JSON-RPC 2.0, NDJSON, SSE |
-| ![RAG and Search](https://img.shields.io/badge/RAG_and_Search-047857?style=flat-square) | Chunking, embeddings, hybrid search, reranking, FAISS, Qdrant, Weaviate, ChromaDB, Elasticsearch, Neo4j |
-| ![Speech AI](https://img.shields.io/badge/Speech_AI-4338CA?style=flat-square) | ASR, TTS, Whisper, wav2vec 2.0, XTTS-v2, StyleTTS2, VITS, Bark, voice cloning |
-| ![ML and DL](https://img.shields.io/badge/ML_and_DL-4338CA?style=flat-square) | Python, NumPy, pandas, scikit-learn, PyTorch, TensorFlow, Hugging Face, OpenCV, CLIP, YOLO |
-| ![Model operations](https://img.shields.io/badge/Model_operations-0E7490?style=flat-square) | MLflow, ONNX, TensorRT, DeepSpeed, quantization, evaluation, experiment tracking |
-| ![Backend and data](https://img.shields.io/badge/Backend_and_data-334155?style=flat-square) | FastAPI, REST, WebSockets, PostgreSQL, Redis, MongoDB, SQL, async processing |
-| ![Cloud and infra](https://img.shields.io/badge/Cloud_and_infra-0E7490?style=flat-square) | Docker, Kubernetes, AWS, GCP, CI/CD, GPU workloads, monitoring |
-| ![Application](https://img.shields.io/badge/Application-334155?style=flat-square) | TypeScript, React, Next.js |
+**B.E. in Computer Science and Engineering**, Sasurie Academy of Engineering, Coimbatore (2016 to 2020), CGPA 7.6 / 10
 
 ---
 
-<img src="./assets/h-education.svg" alt="Education" width="100%"/>
+## Contact
 
-**B.E. in Computer Science and Engineering**
-Sasurie Academy of Engineering, Coimbatore | 2016 to 2020
-
-**Courses and certifications**
-
-- DeepLearning.AI, LLM Specialization
-- LangChain, Application Development
-- Hugging Face, NLP Course
-- fast.ai, Practical Deep Learning
-- AWS Cloud Practitioner, in progress
-
----
-
-<div align="center">
-
-<img src="./assets/h-contact.svg" alt="Let's talk" width="100%"/>
-
-<p>
-<a href="mailto:vijay.aieng@gmail.com"><img src="https://img.shields.io/badge/Email-vijay.aieng@gmail.com-1D4ED8?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://www.linkedin.com/in/vijay-aieng/"><img src="https://img.shields.io/badge/LinkedIn-vijay--aieng-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://vijayai.site"><img src="https://img.shields.io/badge/Portfolio-vijayai.site-0E7490?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<a href="https://github.com/VijayAIeng"><img src="https://img.shields.io/badge/GitHub-VijayAIeng-334155?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-</p>
-
-</div>
+I am open to AI / ML Engineer roles. The best way to reach me is email: [vijay.aieng@gmail.com](mailto:vijay.aieng@gmail.com)
